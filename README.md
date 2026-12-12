@@ -72,66 +72,11 @@ mp_allow_point_servercommand 0
 
 ---
 
-## 四、`game_init.cfg` 示例
 
-将需要在 GameDLL 初始化时读取的参数放入：`<gamedir>/game_init.cfg`
 
-```cfg
-// 示例：按需设置，具体取值请以当前版本官方配置为准
-// bot_enable
-// hostage_ai_enable
-// mp_hullbounds_sets
-```
 
-**注意：**
-* 这里仅列出参数名称示例，未提供未经核实的取值。
-* 修改后必须完全停止并重新启动服务器进程，不能只换地图。
-
+## 四、官方参考
 ---
-
-## 五、`server.cfg` 示例
-
-将常规服务器设置放入：`<gamedir>/server.cfg`
-
-```cfg
-// 常规服务器设置示例，请按需修改
-hostname "My CS 1.6 Server"
-// rcon_password "请设置强密码"
-// sv_password "留空表示不设置进入密码"
-// log on
-```
-
-**注意：**
-* 删除注释符号 `//` 后，相关设置才会生效。
-* 不要公开分享 RCON 密码。
-
----
-
-## 六、服务器控制台命令
-
-以下命令在服务器控制台执行；适用时也可通过有权限的 RCON 会话执行。
-
-| 命令 | 作用 |
-| :--- | :--- |
-| `game version` | 显示已加载 GameDLL 的构建版本、日期和项目网址。 |
-| `endround` | 以平局结束当前回合。 |
-| `endround T` | 以恐怖分子（T）获胜结束当前回合。 |
-| `endround CT` | 以反恐精英（CT）获胜结束当前回合。 |
-| `swapteams` | 交换双方队伍，默认延迟 1 秒后重启回合。 |
-| `swapteams 0` | 交换双方队伍，但不重启回合。 |
-| `swapteams <秒数>` | 交换双方队伍，并在指定秒数后重启回合。 |
-| `give weapon_ak47` | 获得 AK-47；需要 `sv_cheats 1`。 |
-| `impulse 255` | 获得所有武器；需要 `sv_cheats 1`。 |
-| `impulse 200` | 开启带空中加速的 noclip；需要 `sv_cheats 1`。 |
-
-**提醒：**
-* `sv_cheats 1` 会启用作弊相关功能，只应在自己的测试服务器中按需使用。
-* `give`、`impulse` 等命令是否可用，取决于服务器版本、权限和当前状态。
-
----
-
-## 七、官方参考
-
 Reference <https://rehlds.dev/docs/regamedll-cs/bots/>
 
 MAP下载 <https://maps.cs-bg.info/maps/cs/>
