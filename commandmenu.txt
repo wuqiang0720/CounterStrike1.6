@@ -1,0 +1,804 @@
+﻿//CS1.6 Okgogogo增强普及版v3.0 H键
+//E-Sports Life|XiaoReal 编写
+
+"0" "参数设置"
+    {    
+    "0" "一秒后刷新服务器" "sv_restart 1; rcon sv_restart 1"
+    "1" "服务器刷新三次" 
+    {  
+     "1" "个人模式" "exec r3.cfg"
+     "2" "服务器模式" "exec sr3.cfg"
+    }  
+    "2" "重新载入游戏" "restart; rcon restart"
+    "3" "游戏规则设置Ⅰ"
+    {
+	"0" "友方伤害"
+	{
+		"1" "开启" "mp_friendlyfire 1; rcon mp_friendlyfire 1"
+		"2" "关闭" "mp_friendlyfire 0; rcon mp_friendlyfire 0"
+	}
+	"1" "在下一局中杀死团队杀手"
+	{
+		"1" "开启" "mp_tkpunish 1; rcon mp_tkpunish 1"
+		"2" "关闭" "mp_tkpunish 0; rcon mp_tkpunish 0"
+
+	}
+        
+	"2" "踢出懒惰者和团队杀手"
+	{
+		"1" "开启" "mp_autokick 1; rcon mp_autokick 1"
+		"2" "关闭" "mp_autokick 0; rcon mp_autokick 0"
+	}
+
+	"3" "自动平衡人数"
+	{
+		"1" "开启" "mp_autoteambalance 1; mp_limitteams 2; rcon mp_autoteambalance 1; rcon mp_limitteams 2"
+		"2" "关闭" "mp_autoteambalance 0; mp_limitteams 32; rcon mp_autoteambalance 0; rcon mp_limitteams 32"
+	}
+
+	
+        "4" "一键换枪"
+	{
+		"1" "开启" "hud_fastswitch 1; rcon hud_fastswitch 1"
+		"2" "关闭" "hud_fastswitch 0; rcon hud_fastswitch 0"
+	}
+	
+        "5" "战术手电"
+	{
+		"1" "开启" "mp_flashlight 1; rcon mp_flashlight 1"
+		"2" "关闭" "mp_flashlight 0; rcon mp_flashlight 0"
+	}
+
+	"6" "脚步声"
+	{
+		"1" "开启" "mp_footsteps 1; rcon mp_footsteps 1"
+		"2" "关闭" "mp_footsteps 0; rcon mp_footsteps 0"
+        }
+        "7" "警匪通话"
+	{
+		"1" "开启" "sv_alltalk 1; rcon sv_alltalk 1"
+		"2" "关闭" "sv_alltalk 0; rcon sv_alltalk 0"
+        }
+	
+        "8" "观察者"
+	{
+		"1" "允许" "allow_spectators 1; rcon allow_spectators 1"
+		"2" "禁止" "allow_spectators 0; rcon allow_spectators 0"
+	}
+
+	"9" "玩家暂停"
+	{
+		"1" "允许" "pausable 1; rcon pausable 1"
+		"2" "禁止" "pausable 0; rcon pausable 0"
+	}
+	"10" "无限手雷"
+	{
+		"1" "允许" "mp_infinite_grenades  1"
+		"2" "禁止" "mp_infinite_grenades  0"
+	}
+       
+    }
+    "4" "游戏规则设置Ⅱ"
+    {   
+        "1" "游戏开始金钱数"
+	{
+		"1" "$800" "mp_startmoney 800;rcon mp_startmoney 800"
+		"2" "$16000" "mp_startmoney 16000;rcon mp_startmoney 16000"
+	}
+        "2" "任意地点购买(1=双方,2=T,3=CT)" "messagemode mp_buy_anywhere "
+        "3" "获胜限制(局)" "messagemode mp_winlimit"
+        "4" "局数限制(局)" "messagemode mp_maxrounds"
+        "5" "杀死(x)个人质惩罚" "messagemode mp_hostagepenalty"
+	"6" "喷logo间隔(秒)" "messagemode decalfrequency"
+	"7" "死亡视角模式"
+	{
+		"1" "只分组观看" "mp_forcecamera 1;rcon mp_forcecamera 1"
+		"2" "只允许第一人称视角" "mp_forcecamera 2;rcon mp_forcecamera 2"
+		"3" "所有人观看" "mp_forcecamera 0;rcon mp_forcecamera 0"
+                "4" "死后黑屏"
+	        {
+		"1" "开启" "mp_fadetoblack 1;rcon mp_fadetoblack 1"
+		"2" "关闭" "mp_fadetoblack 0;rcon mp_fadetoblack 0"
+	        }
+        }
+        "8" "烟雾弹效果质量"
+		{
+	        "1" "最佳视觉效果" "fastsprites 0"
+		"2" "中等视觉效果" "fastsprites 1"
+		"3" "最差视觉效果" "fastsprites 2"
+		}
+       }
+       "9" "游戏时间设置"
+
+        {       "1" "购买时间(秒)"
+		{
+                "1" "15秒" "mp_buytime 0.25;rcon mp_buytime 0.25"
+		"2" "30秒" "mp_buytime 0.5;rcon mp_buytime 0.5"
+		"3" "60秒" "mp_buytime 1;rcon mp_buytime 1"
+		"4" "90秒" "mp_buytime 1.5;rcon mp_buytime 1.5"
+		"5" "120秒" "mp_buytime 2;rcon mp_buytime 2"
+		"6" "不限时" "mp_buytime 99;rcon mp_buytime 99"
+                "7" "自定义时间(秒)" "messagemode mp_buytime"
+		}		
+                "2" "静止时间(秒)"
+		{
+		"1" "0秒" "mp_freezetime 0;rcon mp_freezetime 0"
+		"2" "3秒" "mp_freezetime 3;rcon mp_freezetime 3"
+                "3" "5秒" "mp_freezetime 5;rcon mp_freezetime 5"
+		"4" "6秒" "mp_freezetime 6;rcon mp_freezetime 6"
+                "5" "10秒" "mp_freezetime 10;rcon mp_freezetime 10"
+		"6" "自定义时间(秒)" "messagemode mp_freezetime"
+                }
+
+		"3" "每张地图时间(分钟)"
+		{
+		"1" "20分" "mp_timelimit 20;rcon mp_timelimit 20"
+		"2" "30分" "mp_timelimit 30;rcon mp_timelimit 30"
+		"3" "60分" "mp_timelimit 60;rcon mp_timelimit 60"
+                "4" "100分" "mp_timelimit 100;rcon mp_timelimit 100"
+		"5" "不限时" "mp_timelimit 0;rcon mp_timelimit 0"
+		}
+		"4" "每一局的时间(分钟)"
+		{
+                "1" "1分45秒" "mp_roundtime 1.75;rcon mp_roundtime 1.75"
+                "2" "2分" "mp_roundtime 2;rcon mp_roundtime 2"
+		"3" "2分30秒" "mp_roundtime 2.5;rcon mp_roundtime 2.5"
+		"4" "3分" "mp_roundtime 3;rcon mp_roundtime 3"
+		"5" "4分" "mp_roundtime 4;rcon mp_roundtime 4"
+		"6" "5分" "mp_roundtime 5;rcon mp_roundtime 5"
+		}	
+		"5" "C4炸弹爆炸时间(秒)"
+		{        
+                "1" "30秒" "mp_c4timer 30;rcon mp_c4timer 30"
+	        "2" "35秒" "mp_c4timer 35;rcon mp_c4timer 35"
+		"3" "45秒" "mp_c4timer 45;rcon mp_c4timer 45"
+		}
+	}
+       
+}
+
+"1" "服务器OP管理设置"
+{
+  "1" "OP密码设置"
+   {	
+        "1" "输入OP口令" "messagemode rcon_password"
+	"2" "设置OP口令" "messagemode rcon_password"
+	"3" "设置服务器密码" "messagemode sv_password"
+        "4" "设置服务器名字" "messagemode hostname"
+   }
+   "2" "服务器参数自定义"
+   {	
+        "1" "购买时间(秒)" "messagemode mp_buytime"
+	"2" "静止时间(秒)" "messagemode mp_freezetime"
+        "3" "每张地图时间(分钟)" "messagemode mp_timelimit"
+	"4" "每一局的时间(分钟)" "messagemode mp_roundtime"
+	"5" "C4炸弹爆炸时间(秒)" "messagemode mp_c4timer"
+	"6" "杀死(x)个人质惩罚" "messagemode mp_hostagepenalty"
+	"7" "两队最大相差人数" "messagemode mp_limitteams"
+	"8" "获胜限制(局)" "messagemode mp_winlimit"
+
+   }
+   "3" "OP更换地图"
+    {
+	"1" "比赛地图de系列Ⅰ"
+	{       
+		"0" "de_dust" "rcon changelevel de_dust"
+		"1" "de_dust2" "rcon changelevel de_dust2"
+		"2" "de_aztec" "rcon changelevel de_aztec"
+		"3" "de_train" "rcon changelevel de_train"
+		"4" "de_nuke" "rcon changelevel de_nuke"
+		"5" "de_cbble" "rcon changelevel de_cbble"
+		"6" "de_inferno" "rcon changelevel de_inferno"
+                "7" "de_prodigy" "rcon changelevel de_prodigy"
+                "8" "de_chateau" "rcon changelevel de_chateau"
+                "9" "de_airstrip" "rcon changelevel de_airstrip"                
+              
+       	}
+        "2" "比赛地图de系列Ⅱ"
+	{                       
+
+                "0" "de_cbble_s" "rcon changelevel de_cbble_s"
+                "1" "de_cpl_tdm" "rcon changelevel de_cpl_tdm"
+                "2" "de_cpl_bomb" "rcon changelevel de_cpl_bomb"  
+                "3" "de_cpl_mill" "rcon changelevel de_cpl_mill"
+                "4" "de_cpl_fire" "rcon changelevel de_cpl_fire"
+                "5" "de_cpl_strike" "rcon changelevel de_cpl_strike"
+                "6" "de_cpl_overrun" "rcon changelevel de_cpl_overrun"    
+                "7" "de_cevo_crete" "rcon changelevel de_cevo_crete"
+                "8" "de_cevo_russka" "rcon changelevel de_cevo_russka"
+                "9" "de_cevo_arsenal" "rcon changelevel de_cevo_arsenal"            
+                               
+	}
+        "3" "比赛地图de系列Ⅲ"
+	{       
+                "0" "de_verso" "rcon changelevel de_verso" 
+                "1" "de_sunny" "rcon changelevel de_sunny" 
+                "2" "de_salt2" "rcon changelevel de_salt2" 
+                "3" "de_forge" "rcon changelevel de_forge"                              
+                "4" "de_tuscan" "rcon changelevel de_tuscan"    
+                "5" "de_czl_nuke" "rcon changelevel de_czl_nuke"
+                "6" "de_czl_silo" "rcon changelevel de_czl_silo"
+                "7" "de_czl_freight" "rcon changelevel de_czl_freight"     
+                "8" "de_esl_autumn" "rcon changelevel de_esl_autumn"
+                "9" "de_esl_raid_beta" "rcon changelevel de_esl_raid_beta"
+                               
+	}
+    
+      "4" "更换地图(输入名称)" "messagemode changelevel" 
+      }
+}
+
+"2" "本机个人设置"
+{
+    
+        "0" "个人设置"
+        {
+                "1" "持枪方式"
+	        {
+		        "1" "右手持枪" "cl_righthand 1"
+		        "2" "左手持枪" "cl_righthand 0"
+	        }  
+                "2" "自动切换到捡起的武器"
+	        {
+		"1" "开启" "_cl_autowepswitch 1"
+		"2" "关闭" "_cl_autowepswitch 0"
+	        }
+		"3" "准星设置"
+                {        
+                        "0" "选择准星颜色" "adjust_crosshair"
+			"1" "准星状态"
+                       {
+                        "1" "动态准星(默认)" "cl_dynamiccrosshair 1"
+			"2" "静态准星" "cl_dynamiccrosshair 0"
+                       }
+		        "2" "准星是否透明"
+		      {
+			"1" "半透明(默认)" "cl_crosshair_translucent 1"
+			"2" "实体" "cl_crosshair_translucent 0"
+		      } 
+                        "3" "准星大小设置"
+		      {
+			"1" "自动大小(默认)" "cl_crosshair_size auto"
+			"2" "较小"           "cl_crosshair_size Small"
+                        "3" "中等"           "cl_crosshair_size medium"
+		        "4" "较大"           "cl_crosshair_size Large"
+                      }      
+                }                                                
+		"4" "雷达类型"
+		{
+			"1" "透明型" "cl_radartype 0"
+			"2" "实体型" "cl_radartype 1"
+		}
+                "5" "亮度设置"
+	        {
+                "1" "较低亮度" "gamma 2.66;brightness 1.38"
+		"2" "中等亮度" "gamma 3.00;brightness 1.38"
+		"3" "较高亮度" "gamma 3.00;brightness 2.00"
+                }
+                "6" "帧补偿"
+	        {
+		"1" "帧补偿0.1" "ex_interp 0.1"
+		"2" "帧补偿0.01" "ex_interp 0.01"
+		}
+                "7" "购买菜单类型"
+		{
+			"1" "图形菜单" "setinfo _vgui_menus 1"
+			"2" "文字菜单" "setinfo _vgui_menus 0"
+		}			
+		"8" "将玩家的名字居中"
+		{
+			"1" "开启" "hud_centerid 1"
+			"2" "关闭" "hud_centerid 0"
+		}
+        }
+        "1" "调整鼠标灵敏度" "messagemode sensitivity"
+        "2" "狙击开镜后鼠标速度" "messagemode zoom_sensitivity_ratio"
+        "3" "更改名字" "messagemode name"
+        "4" "DEMO选项"
+	{
+	"0" "播放DEMO(名称)" "messagemode playdemo"
+        "1" "回放DEMO(名称)" "messagemode viewdemo"
+	"2" "开始录制(名称)" "messagemode record"
+        "3" "连续录制DEMO"   "demo"
+        "4" "停止" "stop"
+        "5" "以4*速/正常速度播放" "fw2"
+        "6" "以2*速/正常速度播放" "fastforward" 
+        "7" "暂停/正常播放" "pauser"                              
+        "8" "以1/2慢速/正常速度播放" "slowmotion"  
+        "9" "以1/4慢速/正常速度播放" "sw2" 
+        }
+        "5" "玩家阴影"
+	{
+		"1" "开启" "cl_shadows 1"
+		"2" "关闭" "cl_shadows 0"
+	}
+
+	"6" "天气效果"
+	{
+		"1" "开启" "cl_weather 1"
+		"2" "关闭" "cl_weather 0"
+	}
+        "7" "FPS设置及图形显示"
+	{       
+                "1" "显示图像帧数[FPS]"
+		{
+			"1" "开启"	"cl_showfps 1"
+			"2" "关闭"	"cl_showfps 0"
+		}
+		"2" "最大FPS值"
+		{
+			"1" "120"	"fps_max 120"
+			"2" "101"	"fps_max 101"
+                        "2" "100"	"fps_max 100"
+		}
+		"3" "网络状况显示模式"
+		{
+			"1" "不显示"	"net_graph 0"
+			"2" "文字显示"	"net_graph 1"
+			"3" "图形显示"	"net_graph 2"
+			"4" "全面显示"	"net_graph 3"
+		}
+		"4" "网络状况显示位置"
+		{
+			"1" "屏幕左下角"	 "net_graphpos 3"
+			"2" "屏幕中部下方"       "net_graphpos 2"
+			"3" "屏幕右下角"	 "net_graphpos 1"
+		}
+		
+        }
+        "8" "重力设置"
+	{
+		"1" "正常模式" "sv_gravity 800"
+		"2" "月球模式" "sv_gravity 80"
+		"3" "高重力模式" "sv_gravity 2000"
+		"4" "无重力模式" "sv_gravity 0"
+	}
+        "9" "玩家编号"
+	{
+		"1" "显示游戏状态" "status; toggleconsole"
+		"2" "显示游戏中人员" "users; toggleconsole"
+		"3" "显示游戏中人员编号" "toggleconsole;vote"
+		"4" "踢除某人" "messagemode kick"
+         }
+
+}
+
+"3" "个人更换地图"
+{
+	"1" "比赛地图de系列Ⅰ"
+	{       
+		"0" "de_dust" "changelevel de_dust"
+		"1" "de_dust2" "changelevel de_dust2"
+		"2" "de_aztec" "changelevel de_aztec"
+		"3" "de_train" "changelevel de_train"
+		"4" "de_nuke" "changelevel de_nuke"
+		"5" "de_cbble" "changelevel de_cbble"
+		"6" "de_inferno" "changelevel de_inferno"
+                "7" "de_prodigy" "changelevel de_prodigy"
+                "8" "de_chateau" "changelevel de_chateau"
+                "9" "de_airstrip" "changelevel de_airstrip"                
+              
+       	}
+        "2" "比赛地图de系列Ⅱ"
+	{                       
+
+                "0" "de_cbble_s" "changelevel de_cbble_s"
+                "1" "de_cpl_tdm" "changelevel de_cpl_tdm"
+                "2" "de_cpl_bomb" "changelevel de_cpl_bomb"  
+                "3" "de_cpl_mill" "changelevel de_cpl_mill"
+                "4" "de_cpl_fire" "changelevel de_cpl_fire"
+                "5" "de_cpl_strike" "changelevel de_cpl_strike"
+                "6" "de_cpl_overrun" "changelevel de_cpl_overrun"    
+                "7" "de_cevo_crete" "changelevel de_cevo_crete"
+                "8" "de_cevo_russka" "changelevel de_cevo_russka"
+                "9" "de_cevo_arsenal" "changelevel de_cevo_arsenal"            
+                               
+	}
+        "3" "比赛地图de系列Ⅲ"
+	{       
+                "0" "de_verso" "changelevel de_verso" 
+                "1" "de_sunny" "changelevel de_sunny" 
+                "2" "de_salt2" "changelevel de_salt2" 
+                "3" "de_forge" "changelevel de_forge"                              
+                "4" "de_tuscan" "changelevel de_tuscan"    
+                "5" "de_czl_nuke" "changelevel de_czl_nuke"
+                "6" "de_czl_silo" "changelevel de_czl_silo"
+                "7" "de_czl_freight" "changelevel de_czl_freight"     
+                "8" "de_esl_autumn" "changelevel de_esl_autumn"
+                "9" "de_esl_raid_beta" "changelevel de_esl_raid_beta"
+                               
+	}
+       "4" "常用地图cs&&fy&&k系列"
+       {                
+                "0" "cs_4rooms" "changelevel cs_4rooms"
+                "1" "cs_italy" "changelevel cs_italy"
+                "2" "cs_office" "changelevel cs_office"
+                "3" "cs_assault" "changelevel cs_assault"
+                "4" "cs_militia " "changelevel cs_militia"
+                "5" "cs_bloodstrike" "changelevel cs_bloodstrike"
+                "6" "fy_iceworld" "changelevel fy_iceworld"
+                "7" "fy_pool_day" "changelevel fy_pool_day"
+                "8" "fy_nadezknivez" "changelevel fy_nadezknivez"
+                "9" "knife_zone" "changelevel knife_zone"            
+              
+       }
+       "5" "练枪地图SK系列"
+       {           
+                "0" "aim_sk_glock" "changelevel aim_sk_glock"
+                "1" "aim_sk_usp_deagle" "changelevel aim_sk_usp_deagle"
+                "2" "aim_sk_galil_famas" "changelevel aim_sk_galil_famas"
+                "3" "aim_sk_ak_m4" "changelevel aim_sk_ak_m4"
+                "4" "aim_sk_aug_sig" "changelevel aim_sk_aug_sig"
+                "5" "aim_sk_awp" "changelevel aim_sk_awp"              
+                
+       }
+       "6" "练枪地图3D系列"
+       {
+                "0" "3d_aim_nuke" "changelevel 3d_aim_nuke"
+                "1" "3d_aim_dust2" "changelevel 3d_aim_dust2"                
+                "2" "3d_aim_train_a" "changelevel 3d_aim_train_a"
+                "3" "3d_aim_train_b" "changelevel 3d_aim_train_b"
+
+       }
+       "7" "练枪地图aim系列"
+       {
+                "0" "aim_usp" "changelevel aim_usp"
+                "1" "aim_21" "changelevel aim_21"
+                "2" "aim_ak-colt" "changelevel aim_ak-colt" 
+                "3" "awp_map" "changelevel awp_map"   
+       }
+       "8" "更换地图(输入名称)" "messagemode changelevel"
+}
+
+"4" "MP3音乐播放"
+{      
+        "0" "音乐选择0"
+	{
+                "0" "播放音乐(00)" "mp3 play mp3/00.mp3"
+		"1" "播放音乐(01)" "mp3 play mp3/01.mp3"
+		"2" "播放音乐(02)" "mp3 play mp3/02.mp3"
+		"3" "播放音乐(03)" "mp3 play mp3/03.mp3"
+		"4" "播放音乐(04)" "mp3 play mp3/04.mp3"
+		"5" "播放音乐(05)" "mp3 play mp3/05.mp3"
+                "6" "播放音乐(06)" "mp3 play mp3/06.mp3"
+                "7" "播放音乐(07)" "mp3 play mp3/07.mp3" 
+                "8" "播放音乐(08)" "mp3 play mp3/08.mp3"
+                "9" "播放音乐(09)" "mp3 play mp3/09.mp3"
+        }
+        "1" "音乐选择1"
+	{
+                "0" "播放音乐(10)" "mp3 play mp3/10.mp3"
+		"1" "播放音乐(11)" "mp3 play mp3/11.mp3"
+		"2" "播放音乐(12)" "mp3 play mp3/12.mp3"
+		"3" "播放音乐(13)" "mp3 play mp3/13.mp3"
+		"4" "播放音乐(14)" "mp3 play mp3/14.mp3"
+		"5" "播放音乐(15)" "mp3 play mp3/15.mp3"
+                "6" "播放音乐(16)" "mp3 play mp3/16.mp3"
+                "7" "播放音乐(17)" "mp3 play mp3/17.mp3" 
+                "8" "播放音乐(18)" "mp3 play mp3/18.mp3"
+                "9" "播放音乐(19)" "mp3 play mp3/19.mp3"
+        }
+        "2" "音乐选择2"
+	{
+                "0" "播放音乐(20)" "mp3 play mp3/20.mp3"
+		"1" "播放音乐(21)" "mp3 play mp3/21.mp3"
+		"2" "播放音乐(22)" "mp3 play mp3/22.mp3"
+		"3" "播放音乐(23)" "mp3 play mp3/23.mp3"
+		"4" "播放音乐(24)" "mp3 play mp3/24.mp3"
+		"5" "播放音乐(25)" "mp3 play mp3/25.mp3"
+                "6" "播放音乐(26)" "mp3 play mp3/26.mp3"
+                "7" "播放音乐(27)" "mp3 play mp3/27.mp3" 
+                "8" "播放音乐(28)" "mp3 play mp3/28.mp3"
+                "9" "播放音乐(29)" "mp3 play mp3/29.mp3"
+       }       
+       "3" "停止播放音乐" "mp3 stop"
+       "4" "调整音乐音量"
+	{
+		"1" "MP3音量(静音)" "MP3Volume 0.0"
+	        "2" "MP3音量(较小)" "MP3Volume 0.3"
+		"3" "MP3音量(一般)" "MP3Volume 0.5"
+                "4" "MP3音量(较大)" "MP3Volume 0.8"
+		"5" "MP3音量(最大)" "MP3Volume 1.0"
+
+	}
+        "5" "调整音效音量"
+	{
+		"1" "音效音量(静音)" "volume 0.0"
+                "2" "音效音量(较小)" "volume 0.3"
+		"3" "音效音量(一般)" "volume 0.5"
+                "4" "音效音量(较大)" "volume 0.8"
+		"5" "音效音量(最大)" "volume 1.0"
+
+	}
+} 
+
+"5" "电脑(Bot)设置"
+{
+	"0" "添加电脑"
+	{       
+	        "1" "电脑名字前缀" "messagemode bot_prefix"
+		"2" "随机添加一个电脑"   "bot_add"
+		"3" "添加电脑(输入数量)" "messagemode bot_quota"	        
+		"4" "添加一个警察" "bot_add_ct"
+		"5" "添加一个匪徒" "bot_add_t"
+		"6" "电脑加入队伍"
+		{
+			"1" "电脑只加入警察" "bot_join_team ct"
+			"2" "电脑只加入匪徒" "bot_join_team t"
+			"3" "可以加入任何队" "bot_join_team any"
+		}
+	}   
+        "1" "杀死电脑"
+		{
+			"1" "杀死全部Bot"        "bot_kill"
+			"2" "杀死某个(输入名字)"  "messagemode bot_kill"
+		}
+	"2" "踢除电脑"
+	        {
+			"1" "踢除全部电脑"       "bot_kick"
+			"2" "踢除某个(输入名字)" "messagemode bot_kick"
+		}  
+        "3" "武器使用限制"
+	{
+		"1" "只用刀子"	"bot_knives_only"
+		"2" "只用手枪"	"bot_pistols_only"
+		"3" "只用狙击"	"bot_snipers_only"
+		"4" "所有武器"	"bot_all_weapons"
+                
+        }
+        "4" "禁用武器开关"
+                               {
+				"1" "&1 手枪"
+				{
+					"1" "可用"	"bot_allow_pistols 1"
+					"2" "禁用"	"bot_allow_pistols 0"
+				}
+				"2" "&2 散弹枪"
+				{
+					"1" "可用"	"bot_allow_shotguns 1"
+					"2" "禁用"	"bot_allow_shotguns 0"
+				}
+				"3" "&3 微型冲锋枪"
+				{
+					"1" "可用"	"bot_allow_sub_machine_guns 1"
+					"2" "禁用"	"bot_allow_sub_machine_guns 0"
+				}
+				"4" "&4 来复枪"
+				{
+					"1" "可用"	"bot_allow_rifles 1"
+					"2" "禁用"	"bot_allow_rifles 0"
+				}
+				"5" "&5 狙击枪"
+				{
+					"1" "可用"	"bot_allow_snipers 1"
+					"2" "禁用"	"bot_allow_snipers 0"
+				}
+				"6" "&6 机关枪"
+				{
+					"1" "可用"	"bot_allow_machine_guns 1"
+					"2" "禁用"	"bot_allow_machine_guns 0"
+				}
+				"7" "&7 手榴弹"
+				{
+					"1" "可用"	"bot_allow_grenades 1"
+					"2" "禁用"	"bot_allow_grenades 0"
+				}
+				"8" "&8 盾牌"
+				{
+					"1" "可用"	"bot_allow_shield 1"
+					"2" "禁用"	"bot_allow_shield 0"
+	                        }
+	                        }		                     
+	"5" "Bot难度设定"
+	{
+			"1" "专家级" "bot_difficulty 3"
+			"2" "困难"   "bot_difficulty 2"
+			"3" "普通"   "bot_difficulty 1"
+			"4" "简单"   "bot_difficulty 0"
+	}
+
+        "6" "是否允许Bot语音"
+		{       
+                        "1" "关闭Bot聊天语音" "bot_chatter off"
+		        "2" "Bot语音模式" 
+                         {   
+                         "1" "标准无线电" "bot_chatter Radio"
+			 "2" "普通"      "bot_chatter Normal"
+                         "3" "最小"      "bot_chatter Minimal"
+                         }
+		}
+	"7" "暂停Bot活动"
+		{
+			"1" "暂停活动" "bot_stop 1"
+			"2" "恢复活动" "bot_stop 0"
+		}
+	"8" "是否允许闲逛"
+		{
+			"1" "允许"   "bot_allow_rogues 1"
+			"2" "禁止" "bot_allow_rogues 0"
+		}
+	
+        "9" "关于(官方电脑信息)" "bot_about"
+}
+
+"6" "中文短信息"
+{      
+       "1" "团队战术短信"
+	{      
+           "1" "战术短信1" 
+	    {   
+                "0" "冲啊"	"say_team +兄弟们，冲啊！;play radio/com_go"
+                "1" "冲A区"	"say_team +冲A区，一起上！"
+		"2" "冲B区"	"say_team +冲B区，一起上！"
+	        "3" "掩护我"	"say_team +我进去看看。你们掩护我。"
+		"4" "支援我"	"say_team +顶不住了！ 快来帮忙。"
+		"5" "不要冲"	"say_team +不要冲，守住这里。"
+            }
+            "2" "战术短信2"    
+            {   
+                "0" "借枪"      "say_team +兄弟们，没钱了，给我弄把枪。谢谢！"
+                "1" "掩护"	"say_team +我过去。你们掩护我。"
+		"2" "支援"	"say_team +顶不住了。 快来帮忙。"
+		"3" "防守"	"say_team +不要冲，守住这里。"
+	     	"4" "撤退"	"say_team +撤退！我来断后。"
+                
+	    }	
+            "3" "战术短信3"
+            {    
+                "0" "拼了"	"say_team +日！ 跟他们拼了！"
+                "1" "转移"	"say_team +同志们给我顶住！我去绕到敌人身后！"
+		"2" "肉搏"	"say_team +这局拼刀子！"
+	   	"3" "问钱"	"say_team +你们还有多少钱？"
+                "4" "加油"	"say_team +兄弟们，加油，弄死他们！"
+            }
+	
+        }
+	"2" "游戏短信"
+	{
+		"0" "问候1" "say +Hi!大家好，本菜鸟来啦。."
+		"1" "问候2" "say +Hello!大家好，很高兴和大家一块竞技。"
+		"2" "再见1" "say +HoHo!大家慢玩， 偶先闪人啦。886。"
+		"3" "再见2" "say +不好意思，服务器今天只能当到这儿了，下次我继续开。"
+                "4" "佩服1" "say +这枪法太鸟了，强！I服了U！" 
+                "5" "佩服2" "say +厉害！ 敝人对你的景仰之情，尤如涛涛江水连绵不绝！" 
+                "6" "邀请1" "say +兄台，你太牛屄了，能不能把你的QQ给我留一下？"
+                "7" "邀请2" "say +这人老是刷，太没劲了！ 我建服务器，你们来不来啊？"
+                
+        }
+	"3" "聊天短信1"
+	{
+		"0" "狂笑"	"say +啊哈哈哈哈！^_^！"
+                "1" "嘲笑"	"say +小样儿，服不服啊？:D "
+                "2" "郁闷"	"say -_-!唉！郁闷呀！"
+		"3" "我晕"	"say -_-!我晕，怎么会这样？"
+                "4" "别太嚣张"	"say +做人不要太嚣张！"
+       }
+       "4" "聊天短信2"
+       {
+		"0" "安静些"	"say +GG，你的麦是不是有问题，听不见你在说什么啊！"
+		"1" "太慢了"	"say +诸位大哥，打CS不是在捉迷藏，能不能动作快点！"
+		"2" "不要用盾"	"say +用盾牌太不公平了，强烈要求大家不用盾牌！公平竞技啊！"
+		"3" "刷新没劲"	"say +怎么老是刷啊，你玩不起啊？再刷就没劲啦！"
+                "4" "请换地图"	"say +OP在吗？换一张地图吧？谢谢！"
+                "5" "抗议被踢"	"say +我是良民啊！为什么把我踢出去了？"                  
+        }
+        "5" "聊天短信3"
+	{       "0" "怀疑作弊"	"say +好强！这个人不是在作弊吧？大家观察观察！"
+                "1" "靠!作弊!"	"say +作弊的！对于你这种人渣我只能说 FUCK YOU !"
+                "2" "没有作弊"	"say (:我比窦娥还冤啊！兄弟我没有作弊啊！为什么高手总是被说成作弊呢？"
+		"3" "找蹲坑的"	"say +快出来蹲坑的！再蹲就蹲出痔疮啦！"
+	}
+        "6" "赢得比赛"
+	{
+                "1" "CT Win"	"say Yeah! Yeah!我们警察就是牛屄！嘿嘿，没办法！"
+		"2" "T Win"	"say Haha! 嗨！我是流氓我怕谁！"
+	}
+
+}       
+"7" "#Cstrike_TEAM_MESSAGE"
+{
+	// Map Specific
+
+	MAP de_train "1" "#Cstrike_train"
+	{
+		"1" "#Cstrike_rush_trainyard" 		"say_team +强攻火车区域的炸弹点！"
+		"2" "#Cstrike_rush_enclosed"		"say_team +强攻围墙里面的炸弹点！"
+		"3" "#Cstrike_flank_them"   		"say_team +侧面攻击他们！"
+		"4" "#Cstrike_bomb_site_secure"  	"say_team +炸弹点已经安全！"
+		"5" "#Cstrike_lend_me_blaster"  	"say_team +帮我啊，混蛋！"
+                "6" "#Cstrike_plant_C4"	                "say_team +安C4啦，快埋炸弹！"
+                "7" "#Cstrike_blow_C4"	                "say_team +雷要炸啦，大伙赶紧闪！"
+	}
+
+	MAP de_vertigo "1" "#Cstrike_vertigo"
+	{
+		"1" "#Cstrike_rush_upper_level" 	"say_team +强攻上面路线！"
+		"2" "#Cstrike_rush_lower_level" 	"say_team +强攻下面路线！"
+		"3" "#Cstrike_flank_them"   		"say_team +侧面攻击他们！"
+		"4" "#Cstrike_snipers_watch_out"	"say_team +狙击手！小心！"
+		"5" "#Cstrike_bomb_site_secure"  	"say_team +炸弹点已经安全！"
+	}
+
+        MAP de_aztec "1" "#Cstrike_aztec"
+	{
+		"1" "#Cstrike_take_bridge"		"say_team +占领吊桥！"
+		"2" "#Cstrike_enemy_at_bomb_site" 	"say_team +敌人在炸弹点！"
+		"3" "#Cstrike_rush_to_bomb_site"   	"say_team +强攻炸弹点！"
+		"4" "#Cstrike_bomb_site_secure"		"say_team +炸弹点已经安全！"
+		"5" "#Cstrike_take_water_route"  	"say_team +占领水下路线！"
+                "6" "#Cstrike_plant_C4"	                "say_team +安C4啦，快埋炸弹！"
+                "7" "#Cstrike_blow_C4"	                "say_team +雷要炸啦，大伙赶紧闪！"
+	}
+
+	MAP de_inferno "1" "#Cstrike_inferno"
+	{
+		"1" "#Cstrike_take_bridge"		"say_team +占领吊桥！"
+		"2" "#Cstrike_enemy_at_bomb_site"	"say_team +敌人在炸弹点！"
+		"3" "#Cstrike_rush_to_bomb_site"	"say_team +强攻炸弹点！"
+		"4" "#Cstrike_bomb_site_secure"		"say_team +炸弹点已经安全！"
+		"5" "#Cstrike_take_water_route"		"say_team +占领水下路线！"
+                "6" "#Cstrike_plant_C4"	                "say_team +安C4啦，快埋炸弹！"
+                "7" "#Cstrike_blow_C4"	                "say_team +雷要炸啦，大伙赶紧闪！"
+	}
+
+	MAP de_nuke "1" "#Cstrike_nuke"
+	{
+		"1" "#Cstrike_go_to_main_hall" 		"say_team +进入主大厅"
+		"2" "#Cstrike_go_to_basement" 		"say_team +到基地去"
+		"3" "#Cstrike_flank_yard"   		"say_team +走侧面的院子"
+		"4" "#Cstrike_flank_comm_room"  	"say_team +走侧面的Comm房间"
+		"5" "#Cstrike_at_entrance_hall"  	"say_team +在入口大厅"
+                "6" "#Cstrike_plant_C4"	                "say_team +安C4啦, 快埋炸弹!!!"
+                "7" "#Cstrike_blow_C4"	                "say_team +雷要炸啦, 大伙赶紧闪!!!"
+	}
+
+	MAP de_cbble "1" "#Cstrike_cbble"
+	{
+		"1" "#Cstrike_heading_central_hall" 	"say_team +沿着走廊前进！"
+		"2" "#Cstrike_heading_underpass" 	"say_team +沿着地下通道前进！"
+		"3" "#Cstrike_sniper_in_tower"   	"say_team +塔楼有狙击手！"
+		"4" "#Cstrike_bomb_target_secure"  	"say_team +炸弹点安全！"
+		"5" "#Cstrike_guard_start_area"  	"say_team +防守起始区域！"
+                "6" "#Cstrike_plant_C4"	                "say_team +安C4啦，快埋炸弹！"
+                "7" "#Cstrike_blow_C4"	                "say_team +雷要炸啦！大伙赶紧闪！"
+	}
+
+	MAP de_dust "1" "#Cstrike_dust"
+	{
+		"1" "#Cstrike_heading_to_hallway" 	"say_team +沿着走廊前进！"
+		"2" "#Cstrike_heading_underpass" 	"say_team +沿着地下通道前进！"
+		"3" "#Cstrike_bomb_a_secure"   		"say_team +炸弹点A安全"
+		"4" "#Cstrike_bomb_b_secure"  		"say_team +炸弹点B安全"
+		"5" "#Cstrike_sniper_at_underpass"  	"say_team +地下通道有狙击手"
+	}
+
+	MAP de_dust2 "1" "#Cstrike_dust2"
+	{
+		"1" "#Cstrike_heading_to_hallway" 	"say_team +沿着走廊前进！"
+		"2" "#Cstrike_heading_underpass" 	"say_team +沿着地下通道前进！"
+		"3" "#Cstrike_bomb_a_secure"   		"say_team +炸弹点A安全"
+		"4" "#Cstrike_bomb_b_secure"  		"say_team +炸弹点B安全"
+		"5" "#Cstrike_heading_to_tunnel"  	"say_team +沿着通道前进！"
+                "6" "#Cstrike_plant_C4"	                "say_team +安C4啦，快埋炸弹！"
+                "7" "#Cstrike_blow_C4"	                "say_team +雷要炸啦，大伙赶紧闪！"
+	}
+
+	MAP cs_italy "1" "#Cstrike_italy"
+	{
+		"1" "#Cstrike_meet_at_market" 		"say_team +到集市集合！"
+		"2" "#Cstrike_rush_the_house" 		"say_team +强攻房子！"
+		"3" "#Cstrike_head_to_wine_cellar"   	"say_team +沿着酒窖前进！"
+		"4" "#Cstrike_rush_long_passage"  	"say_team +强攻长通道！"
+		"5" "#Cstrike_hostages_rescued"  	"say_team +人质已经被营救！"
+	}
+     "1" "#Cstrike_Cover_Me"            "say_team +掩护我！;play radio/ct_coverme"
+     "2" "#Cstrike_Acknowledged"	"say_team +明白，知道了！;play radio/roger"
+     "3" "#Cstrike_Negative"		"say_team +哥们儿真不行！Negative!;play radio/negative"
+     "4" "#Cstrike_Go"			"say_team +兄弟们，冲啊！;play radio/com_go"
+     "5" "#Cstrike_On_My_Way"		"say_team +我正在路上！;play radio/roger"
+     "6" "#Cstrike_Need_Backup"		"say_team +需要帮助！;play radio/ct_backup"
+     "7" "#Cstrike_Enemy_spotted"	"say_team +发现敌人了，大家小心点儿！;play radio/ct_enemys"
+     "8" "注意手雷"                   "say_team +注意手雷!;play radio/ct_fireinhole"
+
+     }
+"8" "退出菜单" 
