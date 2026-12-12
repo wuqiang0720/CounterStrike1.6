@@ -130,7 +130,7 @@ hostname "My CS 1.6 Server"
 
 ## 七、官方参考
 
-* **ReGameDLL_CS 官方 `game.cfg`**（可查阅所有可用设置、取值及安全说明）：  
-  <https://github.com/rehlds/ReGameDLL_CS/blob/master/dist/game.cfg>
+Reference <https://rehlds.dev/docs/regamedll-cs/bots/>
 
-> 建议以当前安装版本对应的上游配置文件为最终依据。
+MAP下载 <https://maps.cs-bg.info/maps/cs/>
+
