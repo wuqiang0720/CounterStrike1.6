@@ -1,9 +1,3 @@
-下载[mp.dll](https://raw.githubusercontent.com/wuqiang0720/CounterStrike1.6/refs/heads/main/mp.dll)到入学游戏目录,替换到旧的dll文件并备份.
-SteamLibrary\steamapps\common\Half-Life\cstrike\dlls\
-<img width="911" height="273" alt="image" src="https://github.com/user-attachments/assets/c2991a6b-a85b-4247-a280-4a7e6d0890e9" />
-
-<img width="1178" height="367" alt="image" src="https://github.com/user-attachments/assets/37eb20b6-cc85-4797-b634-a20bb0f4f8e8" />
-
 
 ## 适用范围
 
